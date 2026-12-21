@@ -33,7 +33,7 @@ export const translation: TranslationObject = {
 		const map: Record<TooltipProps["kind"], string> = {
 			element: "要素関数",
 			contextual: "コンテキスト関数",
-			constructor: "コンストラクタ",
+			constructor: "コンストラクター",
 			definitions: "定義",
 			parameters: "引数",
 			variadic: "可変長引数",
@@ -139,11 +139,11 @@ export const Translation: TranslationComponent = (props) => {
 			);
 
 		case "constructor":
-			return <Fragment>コンストラクタ</Fragment>;
+			return <Fragment>コンストラクター</Fragment>;
 		case "constructorDescription":
 			return (
 				<Fragment>
-					コンストラクタを持つ型の場合、関数のように呼び出すことで、その型の新しい値を作成できます。
+					コンストラクターを持つ型の場合、関数のように呼び出すことで、その型の新しい値を作成できます。
 				</Fragment>
 			);
 		case "definitionsOf":
